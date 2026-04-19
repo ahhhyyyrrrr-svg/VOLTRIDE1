@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bikes — VoltRide</title>
+  <meta name="description" content="Three bikes. Zero compromises. Browse the VoltRide lineup: Urban Glide, Trail Storm, and Fold X." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo"><span class="logo-mark">⚡</span> VOLTRIDE</a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="bikes.html" class="active">Bikes</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <a href="bikes.html" class="btn btn-primary" style="padding: 10px 20px;">Shop Now</a>
+    </div>
+  </header>
+
+  <div class="container">
+    <div class="page-head">
+      <span class="eyebrow">The Collection</span>
+      <h1>Pick your ride.</h1>
+      <p>Three bikes. Zero compromises. Every model is engineered for a specific kind of rider — find yours below.</p>
+    </div>
+
+    <!-- Urban Glide -->
+    <article class="bike-row">
+      <div class="bike-row-img"><img src="bike-urban.jpg" alt="Urban Glide" /></div>
+      <div>
+        <span class="eyebrow">City commuter, redefined.</span>
+        <h2>Urban Glide</h2>
+        <p class="desc">Cut through traffic with stealth and ease. Integrated lights, hydraulic disc brakes, and an app-connected display make Urban Glide the apex commuter.</p>
+        <div class="specs">
+          <div class="spec"><div class="spec-icon">🔋</div><div class="spec-label">Range</div><div class="spec-value">75 mi</div></div>
+          <div class="spec"><div class="spec-icon">⏱</div><div class="spec-label">Top Speed</div><div class="spec-value">28 mph</div></div>
+          <div class="spec"><div class="spec-icon">⚡</div><div class="spec-label">Motor</div><div class="spec-value">500W Mid-Drive</div></div>
+          <div class="spec"><div class="spec-icon">⚖</div><div class="spec-label">Weight</div><div class="spec-value">48 lb</div></div>
+        </div>
+        <ul class="feature-list">
+          <li>Integrated front + rear lights</li>
+          <li>Smart app dashboard</li>
+          <li>Anti-theft GPS</li>
+          <li>Belt drive — no maintenance</li>
+        </ul>
+        <div class="price-box">
+          <div><div class="price-label">Price</div><div class="price-amount">₱139,000</div></div>
+          <button class="btn btn-primary">Buy Now</button>
+        </div>
+      </div>
+    </article>
+
+    <!-- Trail Storm (reversed) -->
+    <article class="bike-row reverse">
+      <div class="bike-row-img"><img src="bike-trail.jpg" alt="Trail Storm" /></div>
+      <div>
+        <span class="eyebrow">Conquer any terrain.</span>
+        <h2>Trail Storm</h2>
+        <p class="desc">Built for backcountry punishment. Full suspension, fat 4.0" tires, and a torque-sensing motor that climbs anything you point it at.</p>
+        <div class="specs">
+          <div class="spec"><div class="spec-icon">🔋</div><div class="spec-label">Range</div><div class="spec-value">60 mi</div></div>
+          <div class="spec"><div class="spec-icon">⏱</div><div class="spec-label">Top Speed</div><div class="spec-value">32 mph</div></div>
+          <div class="spec"><div class="spec-icon">⚡</div><div class="spec-label">Motor</div><div class="spec-value">750W Bafang</div></div>
+          <div class="spec"><div class="spec-icon">⚖</div><div class="spec-label">Weight</div><div class="spec-value">62 lb</div></div>
+        </div>
+        <ul class="feature-list">
+          <li>Full air suspension — 150mm travel</li>
+          <li>4-piston hydraulic brakes</li>
+          <li>Torque-sensing pedal assist</li>
+          <li>IP65 weatherproof</li>
+        </ul>
+        <div class="price-box">
+          <div><div class="price-label">Price</div><div class="price-amount">₱219,000</div></div>
+          <button class="btn btn-primary">Buy Now</button>
+        </div>
+      </div>
+    </article>
+
+    <!-- Fold X -->
+    <article class="bike-row" style="margin-bottom: 80px;">
+      <div class="bike-row-img"><img src="bike-folding.jpg" alt="Fold X" /></div>
+      <div>
+        <span class="eyebrow">Big power. Small footprint.</span>
+        <h2>Fold X</h2>
+        <p class="desc">Folds in 8 seconds. Fits under your desk, in your trunk, on the train. Big-bike performance in a portable frame.</p>
+        <div class="specs">
+          <div class="spec"><div class="spec-icon">🔋</div><div class="spec-label">Range</div><div class="spec-value">45 mi</div></div>
+          <div class="spec"><div class="spec-icon">⏱</div><div class="spec-label">Top Speed</div><div class="spec-value">20 mph</div></div>
+          <div class="spec"><div class="spec-icon">⚡</div><div class="spec-label">Motor</div><div class="spec-value">350W Hub</div></div>
+          <div class="spec"><div class="spec-icon">⚖</div><div class="spec-label">Weight</div><div class="spec-value">38 lb</div></div>
+        </div>
+        <ul class="feature-list">
+          <li>8-second fold mechanism</li>
+          <li>Magnesium alloy frame</li>
+          <li>USB charging port</li>
+          <li>Color LCD display</li>
+        </ul>
+        <div class="price-box">
+          <div><div class="price-label">Price</div><div class="price-amount">₱99,000</div></div>
+          <button class="btn btn-primary">Buy Now</button>
+        </div>
+      </div>
+    </article>
+  </div>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="logo"><span class="logo-mark">⚡</span> VOLTRIDE</div>
+          <p class="tagline">Premium electric bikes built to outlast the ride.</p>
+        </div>
+        <div><h4>Explore</h4><ul><li><a href="bikes.html">Bikes</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+        <div><h4>Contact</h4><ul><li>hello@voltride.com</li><li>09823561471</li><li>Malaybalay City, Bukidnon</li></ul></div>
+        <div><h4>Follow</h4><ul><li><a href="#">Instagram</a></li><li><a href="#">Twitter</a></li><li><a href="#">YouTube</a></li></ul></div>
+      </div>
+      <div class="copyright">© 2026 VoltRide. All rights reserved.</div>
+    </div>
+  </footer>
+</body>
+</html>

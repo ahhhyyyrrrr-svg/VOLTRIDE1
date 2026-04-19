@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — VoltRide</title>
+  <meta name="description" content="Get in touch with VoltRide. Email, phone, or visit our workshop in Malaybalay City, Bukidnon." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo"><span class="logo-mark">⚡</span> VOLTRIDE</a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="bikes.html">Bikes</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+      </nav>
+      <a href="bikes.html" class="btn btn-primary" style="padding: 10px 20px;">Shop Now</a>
+    </div>
+  </header>
+
+  <div class="container">
+    <div class="page-head">
+      <span class="eyebrow">Get in Touch</span>
+      <h1>Let's talk.</h1>
+      <p>Questions about a bike, a service issue, or just want to say hi? We read every message.</p>
+    </div>
+
+    <div class="contact-grid">
+      <div style="display: flex; flex-direction: column; gap: 16px;">
+        <div class="contact-card">
+          <div class="contact-icon">✉</div>
+          <div><div class="contact-label">Email</div><div class="contact-value">hello@voltride.com</div></div>
+        </div>
+        <div class="contact-card">
+          <div class="contact-icon">📞</div>
+          <div><div class="contact-label">Phone</div><div class="contact-value">09823561471</div></div>
+        </div>
+        <div class="contact-card">
+          <div class="contact-icon">📍</div>
+          <div><div class="contact-label">Workshop</div><div class="contact-value">Claro Ubos Sumpong, Malaybalay City, Bukidnon</div></div>
+        </div>
+        <div class="contact-card" style="display: block;">
+          <div class="contact-label">Follow us</div>
+          <div class="socials">
+            <a href="#" class="social">IG</a>
+            <a href="#" class="social">TW</a>
+            <a href="#" class="social">YT</a>
+          </div>
+          <div class="muted" style="margin-top: 12px; font-size: 14px;">@voltride</div>
+        </div>
+      </div>
+
+      <form class="contact-form" onsubmit="event.preventDefault(); alert('Message sent! We\'ll be in touch within 24 hours.'); this.reset();">
+        <div class="field">
+          <label for="name">Name</label>
+          <input id="name" type="text" maxlength="100" placeholder="Your name" required />
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input id="email" type="email" maxlength="255" placeholder="you@example.com" required />
+        </div>
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" maxlength="1000" rows="5" placeholder="How can we help?" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center;">Send Message</button>
+      </form>
+    </div>
+  </div>
+
+  <footer class="footer" style="margin-top: 96px;">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="logo"><span class="logo-mark">⚡</span> VOLTRIDE</div>
+          <p class="tagline">Premium electric bikes built to outlast the ride.</p>
+        </div>
+        <div><h4>Explore</h4><ul><li><a href="bikes.html">Bikes</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+        <div><h4>Contact</h4><ul><li>hello@voltride.com</li><li>09823561471</li><li>Malaybalay City, Bukidnon</li></ul></div>
+        <div><h4>Follow</h4><ul><li><a href="#">Instagram</a></li><li><a href="#">Twitter</a></li><li><a href="#">YouTube</a></li></ul></div>
+      </div>
+      <div class="copyright">© 2026 VoltRide. All rights reserved.</div>
+    </div>
+  </footer>
+</body>
+</html>
